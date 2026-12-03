@@ -1,0 +1,41 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f8fb;
+    text-align: center;
+}
+
+header {
+    background: #087e8b;
+    color: white;
+    padding: 25px;
+}
+
+.hero {
+    padding: 65px 20px;
+    background: #e0f7fa;
+}
+
+button {
+    background: #087e8b;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.services {
+    padding: 30px;
+}
+
+.card {
+    display: inline-block;
+    background: white;
+    padding: 25px;
+    margin: 12px;
+    width: 200px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #cccccc;
+}

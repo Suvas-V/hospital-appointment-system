@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Appointment</title>
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<header>
+    <h1>City Care Hospital</h1>
+    <p>Doctor Appointment Booking</p>
+</header>
+
+<section class="hero">
+
+    <h2>Book Your Appointment</h2>
+
+    <h3>{{ doctor['name'] }}</h3>
+    <p>Specialization: {{ doctor['specialization'] }}</p>
+
+    <form method="POST">
+
+        <p>
+            <label>Select Appointment Date</label><br>
+            <input type="date" name="date" required>
+        </p>
+
+        <p>
+            <label>Select Appointment Time</label><br>
+            <select name="time" required>
+                <option value="">Choose Time</option>
+                <option value="09:00 AM">09:00 AM</option>
+                <option value="10:00 AM">10:00 AM</option>
+                <option value="11:00 AM">11:00 AM</option>
+                <option value="02:00 PM">02:00 PM</option>
+                <option value="03:00 PM">03:00 PM</option>
+                <option value="04:00 PM">04:00 PM</option>
+            </select>
+        </p>
+
+        <button type="submit">
+            Confirm Appointment
+        </button>
+
+    </form>
+
+    <p><a href="/doctors">Back to Doctors</a></p>
+
+</section>
+
+</body>
+</html>
